@@ -1,0 +1,26 @@
+#include <stdio.h>
+
+int main() {
+    printf("Squares of first 10 natural numbers:\n");
+    int a = 1;
+    printf("%d^2=%d\n", a, a * a);
+    a++;
+    printf("%d^2=%d\n", a, a * a);
+    a++;
+    printf("%d^2=%d\n", a, a * a);
+    a++;
+    printf("%d^2=%d\n", a, a * a);
+    a++;
+    printf("%d^2=%d\n", a, a * a);
+    a++;
+    printf("%d^2=%d\n", a, a * a);
+    a++;
+    printf("%d^2=%d\n", a, a * a);
+    a++;
+    printf("%d^2=%d\n", a, a * a);
+    a++;
+    printf("%d^2=%d\n", a, a * a);
+    a++;
+    printf("%d^2=%d\n", a, a * a);
+    return 0;
+}
